@@ -9733,5 +9733,170 @@
         "change_percent": -5.09
       }
     ]
+  },
+  {
+    "week_ending": "2026-12-11",
+    "etfs": [
+      {
+        "ticker": "XLC",
+        "price": 110.98,
+        "change_percent": 2.73
+      },
+      {
+        "ticker": "XAR",
+        "price": 232.17,
+        "change_percent": 0.33
+      },
+      {
+        "ticker": "XTL",
+        "price": 184.15,
+        "change_percent": -1.29
+      },
+      {
+        "ticker": "XHE",
+        "price": 92.87,
+        "change_percent": -1.51
+      },
+      {
+        "ticker": "XRT",
+        "price": 86.15,
+        "change_percent": -1.6
+      },
+      {
+        "ticker": "XLRE",
+        "price": 43.57,
+        "change_percent": -1.78
+      },
+      {
+        "ticker": "XNTK",
+        "price": 300.91,
+        "change_percent": -1.92
+      },
+      {
+        "ticker": "RWR",
+        "price": 110.34,
+        "change_percent": -2.02
+      },
+      {
+        "ticker": "XHB",
+        "price": 100.66,
+        "change_percent": -2.26
+      },
+      {
+        "ticker": "XLG",
+        "price": 56.2,
+        "change_percent": -2.63
+      },
+      {
+        "ticker": "XLK",
+        "price": 156.07,
+        "change_percent": -2.95
+      },
+      {
+        "ticker": "XSD",
+        "price": 403.13,
+        "change_percent": -3.11
+      },
+      {
+        "ticker": "XLV",
+        "price": 179.46,
+        "change_percent": -3.19
+      },
+      {
+        "ticker": "XHS",
+        "price": 139.05,
+        "change_percent": -3.61
+      },
+      {
+        "ticker": "XLP",
+        "price": 89.28,
+        "change_percent": -3.61
+      },
+      {
+        "ticker": "XLF",
+        "price": 54.31,
+        "change_percent": -3.79
+      },
+      {
+        "ticker": "XLY",
+        "price": 115.27,
+        "change_percent": -3.9
+      },
+      {
+        "ticker": "XLI",
+        "price": 163.53,
+        "change_percent": -4.17
+      },
+      {
+        "ticker": "XTN",
+        "price": 99.21,
+        "change_percent": -4.18
+      },
+      {
+        "ticker": "XPH",
+        "price": 66.63,
+        "change_percent": -4.47
+      },
+      {
+        "ticker": "KCE",
+        "price": 145.41,
+        "change_percent": -4.87
+      },
+      {
+        "ticker": "XBI",
+        "price": 156.33,
+        "change_percent": -4.96
+      },
+      {
+        "ticker": "XSW",
+        "price": 198.48,
+        "change_percent": -5.15
+      },
+      {
+        "ticker": "XLB",
+        "price": 49.86,
+        "change_percent": -5.19
+      },
+      {
+        "ticker": "XLU",
+        "price": 41.81,
+        "change_percent": -5.85
+      },
+      {
+        "ticker": "KBE",
+        "price": 57.79,
+        "change_percent": -6.34
+      },
+      {
+        "ticker": "KRE",
+        "price": 62.54,
+        "change_percent": -6.34
+      },
+      {
+        "ticker": "KIE",
+        "price": 60.48,
+        "change_percent": -6.39
+      },
+      {
+        "ticker": "XLE",
+        "price": 58.82,
+        "change_percent": -6.5
+      },
+      {
+        "ticker": "XME",
+        "price": 84.34,
+        "change_percent": -7.51
+      },
+      {
+        "ticker": "XOP",
+        "price": 157.24,
+        "change_percent": -8.33
+      },
+      {
+        "ticker": "XES",
+        "price": 90.87,
+        "change_percent": -8.98
+      }
+    ]
   }
 ]
