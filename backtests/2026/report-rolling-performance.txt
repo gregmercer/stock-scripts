@@ -56,6 +56,7 @@ Period                         | Top 10 ETFs (by Geometric Average)
 2026-09-25 - 2026-11-27        | XLP, XRT, XLV, XHB, XLY, KIE, XLU, RWR, XLB, XLRE
 2026-10-02 - 2026-12-04        | XLP, XLU, XLV, XLY, KIE, XHS, XSW, XLRE, XRT, XBI
 2026-10-09 - 2026-12-11        | XLP, XLV, XLRE, RWR, XLU, XLY, XPH, XHE, XHS, XRT
+2026-10-16 - 2026-12-18        | XLP, XPH, XHE, XLRE, RWR, XHS, XLY, XLV, XLU, XLC
 
 ================================================================================
 Detailed Breakdown
@@ -825,3 +826,18 @@ Rank   Ticker   Geo Avg %      Weeks Positive   Most Recent %
 8      XHE              0.44% 6                         -1.51%
 9      XHS              0.42% 8                         -3.61%
 10     XRT              0.42% 7                         -1.60%
+
+Period: 2026-10-16 to 2026-12-18
+--------------------------------------------------------------------------------
+Rank   Ticker   Geo Avg %      Weeks Positive   Most Recent %   
+--------------------------------------------------------------------------------
+1      XLP              0.66% 6                         -0.16%
+2      XPH              0.65% 6                          3.54%
+3      XHE              0.65% 6                          2.74%
+4      XLRE             0.63% 8                          1.68%
+5      RWR              0.59% 8                          0.58%
+6      XHS              0.43% 8                          2.12%
+7      XLY              0.42% 6                          2.08%
+8      XLV              0.41% 6                         -0.79%
+9      XLU              0.37% 7                          2.77%
+10     XLC              0.32% 6                          2.71%
